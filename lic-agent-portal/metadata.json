@@ -1,0 +1,6 @@
+{
+  "name": "LIC Agent Portal",
+  "description": "Manage LIC clients, insurance policies, premium payments, and commission records in one centralized workspace.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
